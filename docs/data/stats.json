@@ -1294,13 +1294,19 @@
           "subs": 75,
           "views": 162575,
           "videos": 242
+        },
+        {
+          "ts": "2026-11-29T10:59:49Z",
+          "subs": 75,
+          "views": 164373,
+          "videos": 245
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-29T02:38:43Z",
+        "ts": "2026-11-29T10:59:49Z",
         "subs": 75,
-        "views": 162575,
-        "videos": 242
+        "views": 164373,
+        "videos": 245
       }
     },
     "UCHQHkJNRPYtJtEgdtxCPeZQ": {
@@ -2639,10 +2645,16 @@
           "subs": 7,
           "views": 13847,
           "videos": 33
+        },
+        {
+          "ts": "2026-11-29T10:59:49Z",
+          "subs": 7,
+          "views": 13847,
+          "videos": 33
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-29T02:38:43Z",
+        "ts": "2026-11-29T10:59:49Z",
         "subs": 7,
         "views": 13847,
         "videos": 33
@@ -3918,10 +3930,16 @@
           "subs": 0,
           "views": 6,
           "videos": 2
+        },
+        {
+          "ts": "2026-11-29T10:59:49Z",
+          "subs": 0,
+          "views": 6,
+          "videos": 2
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-29T02:38:43Z",
+        "ts": "2026-11-29T10:59:49Z",
         "subs": 0,
         "views": 6,
         "videos": 2
@@ -4477,12 +4495,18 @@
           "subs": 17,
           "views": 19951,
           "videos": 67
+        },
+        {
+          "ts": "2026-11-29T10:59:49Z",
+          "subs": 17,
+          "views": 20072,
+          "videos": 67
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-29T02:38:43Z",
+        "ts": "2026-11-29T10:59:49Z",
         "subs": 17,
-        "views": 19951,
+        "views": 20072,
         "videos": 67
       }
     },
@@ -4700,13 +4724,19 @@
           "subs": 29,
           "views": 57420,
           "videos": 139
+        },
+        {
+          "ts": "2026-11-29T10:59:49Z",
+          "subs": 29,
+          "views": 58526,
+          "videos": 142
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-29T02:38:43Z",
+        "ts": "2026-11-29T10:59:49Z",
         "subs": 29,
-        "views": 57420,
-        "videos": 139
+        "views": 58526,
+        "videos": 142
       }
     }
   },
@@ -4859,7 +4889,7 @@
       "title": "29 Ekim güncel akaryakıt fiyatları #Shorts",
       "published": "2026-10-29T01:32:06Z",
       "thumbnail": "https://i.ytimg.com/vi/wNHvZB7xZH0/mqdefault.jpg",
-      "views": 667,
+      "views": 668,
       "likes": 0,
       "comments": 0,
       "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
@@ -4954,11 +4984,33 @@
       "channelTitle": "Pufi Kids"
     },
     {
+      "videoId": "ohAhKWCeI5o",
+      "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti #Shorts",
+      "published": "2026-11-29T10:01:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/ohAhKWCeI5o/mqdefault.jpg",
+      "views": 8,
+      "likes": 2,
+      "comments": 0,
+      "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
+      "channelTitle": "VİP Magazin Gündemi"
+    },
+    {
+      "videoId": "MxYeQPmszKE",
+      "title": "Kazım Koyuncu rolüne hazırlık: Cem Yiğit Üzümoğlu 19 kilo verdi #Shorts",
+      "published": "2026-11-29T10:00:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/MxYeQPmszKE/mqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
+      "channelTitle": "VİP Magazin Gündemi"
+    },
+    {
       "videoId": "PUV5edZWecc",
       "title": "Mihriban Er yakın dostu Nilüfer Keser'in son anlarını anlattı! 'Benim yanımda vefat etti' #Shorts",
       "published": "2026-11-28T20:32:14Z",
       "thumbnail": "https://i.ytimg.com/vi/PUV5edZWecc/mqdefault.jpg",
-      "views": 1131,
+      "views": 1149,
       "likes": 2,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -4969,7 +5021,7 @@
       "title": "48 yıllık eşine son kez baktı: Helalleşemedim #Shorts",
       "published": "2026-11-28T20:32:10Z",
       "thumbnail": "https://i.ytimg.com/vi/Eljokt0BQRU/mqdefault.jpg",
-      "views": 863,
+      "views": 1166,
       "likes": 3,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -4980,7 +5032,7 @@
       "title": "Yahudi asıllı şarkıcı Linet'ten İsrail'e tepki! 'Zulüm bizdense ben bizden değilim' #Shorts",
       "published": "2026-11-28T09:57:58Z",
       "thumbnail": "https://i.ytimg.com/vi/ALJPPsN1vlY/mqdefault.jpg",
-      "views": 990,
+      "views": 1004,
       "likes": 1,
       "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -4991,7 +5043,7 @@
       "title": "‘Anılar şarkısı kimin?’ krizi çıkmıştı! Ahmet Selçuk İlkan’dan Coşkun Sabah’a zeytin dalı: Gönül kır",
       "published": "2026-11-28T09:57:50Z",
       "thumbnail": "https://i.ytimg.com/vi/OUO9XooSkYo/mqdefault.jpg",
-      "views": 253,
+      "views": 259,
       "likes": 1,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5002,7 +5054,7 @@
       "title": "Oyuncu Kıvanç Kılınç: Barış pratikte toplumsal uzlaşıyla tabana yayılmalı #Shorts",
       "published": "2026-11-27T21:36:47Z",
       "thumbnail": "https://i.ytimg.com/vi/o6Uz8xmDN7s/mqdefault.jpg",
-      "views": 522,
+      "views": 574,
       "likes": 1,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5013,8 +5065,8 @@
       "title": "Ünlülere yönelik ‘uyuşturucu’ soruşturmasında 3 kişinin testi pozitif, 12 kişinin negatif çıktı #Sho",
       "published": "2026-11-27T21:36:41Z",
       "thumbnail": "https://i.ytimg.com/vi/KItStoedtmM/mqdefault.jpg",
-      "views": 922,
-      "likes": 2,
+      "views": 1016,
+      "likes": 3,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
       "channelTitle": "VİP Magazin Gündemi"
@@ -5024,7 +5076,7 @@
       "title": "Derya Uluğ ve Asil Gök evlendi... Serdar Ortaç'ın düğündeki sorusu gündem oldu: 'Ne buldun bu herift",
       "published": "2026-11-27T10:41:16Z",
       "thumbnail": "https://i.ytimg.com/vi/OreBZyr6n8U/mqdefault.jpg",
-      "views": 1114,
+      "views": 1120,
       "likes": 6,
       "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5046,7 +5098,7 @@
       "title": "Ahmet Uluçay'ın \"Karpuz Kabuğundan Gemiler Yapmak\" filmi televizyonda yayımlanacak #Shorts",
       "published": "2026-11-26T21:52:22Z",
       "thumbnail": "https://i.ytimg.com/vi/-0mJt38-Rdk/mqdefault.jpg",
-      "views": 202,
+      "views": 206,
       "likes": 1,
       "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5057,7 +5109,7 @@
       "title": "Mustafa Keser'in acı günü: 48 yıllık eşi Nilüfer Keser hayatını kaybetti #Shorts",
       "published": "2026-11-26T17:14:04Z",
       "thumbnail": "https://i.ytimg.com/vi/K7fvdg5YdQw/mqdefault.jpg",
-      "views": 1051,
+      "views": 1052,
       "likes": 8,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5068,7 +5120,7 @@
       "title": "Mustafa Keser'in eşi Nilüfer Keser vefat etti! Nilüfer Keser neden öldü, hastalığı neydi, kaç yaşınd",
       "published": "2026-11-26T17:13:49Z",
       "thumbnail": "https://i.ytimg.com/vi/2eRsGUk0s84/mqdefault.jpg",
-      "views": 1050,
+      "views": 1053,
       "likes": 11,
       "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5134,7 +5186,7 @@
       "title": "Can Bonomo Oğlu Roman'ı Okuldan Motosikletle Aldı: Eşi Öykü Karayel'in Ödülü İçin Konuştu! #Shorts",
       "published": "2026-11-25T11:01:53Z",
       "thumbnail": "https://i.ytimg.com/vi/AHlCIJPoRLM/mqdefault.jpg",
-      "views": 1014,
+      "views": 1015,
       "likes": 6,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5145,30 +5197,8 @@
       "title": "Ünlülere uyuşturucu operasyonunda yeni dalga: Çok sayıda isim adliyede! Listede Özcan Deniz, Burcu Ö",
       "published": "2026-11-25T11:01:47Z",
       "thumbnail": "https://i.ytimg.com/vi/chIk8zo24fc/mqdefault.jpg",
-      "views": 1010,
+      "views": 1012,
       "likes": 4,
-      "comments": 0,
-      "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
-      "channelTitle": "VİP Magazin Gündemi"
-    },
-    {
-      "videoId": "T3cNUeXgRv4",
-      "title": "Rihanna ve A$AP Rocky Kusursuz Bir Uyum İçinde #Shorts",
-      "published": "2026-11-24T22:45:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/T3cNUeXgRv4/mqdefault.jpg",
-      "views": 317,
-      "likes": 2,
-      "comments": 0,
-      "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
-      "channelTitle": "VİP Magazin Gündemi"
-    },
-    {
-      "videoId": "qV-CGYDk6MI",
-      "title": "Son Dakika... İstanbul'da ünlülere yönelik 'uyuşturucu' operasyonu: Gözaltına alınan isimler arasınd",
-      "published": "2026-11-24T22:45:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/qV-CGYDk6MI/mqdefault.jpg",
-      "views": 85,
-      "likes": 0,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
       "channelTitle": "VİP Magazin Gündemi"
@@ -5189,7 +5219,7 @@
       "title": "Bodrum Duvarının Arkasındaki 85 Metrelik Şehir! #shorts",
       "published": "2026-11-27T09:00:49Z",
       "thumbnail": "https://i.ytimg.com/vi/bf9IRHZnIPA/mqdefault.jpg",
-      "views": 174,
+      "views": 175,
       "likes": 2,
       "comments": 0,
       "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
@@ -5321,7 +5351,7 @@
       "title": "Çöl Yağmur Ormanını Nasıl Besler? 🏜️ 🌳 #shorts",
       "published": "2026-11-19T09:00:51Z",
       "thumbnail": "https://i.ytimg.com/vi/bg15uTYznJA/mqdefault.jpg",
-      "views": 246,
+      "views": 248,
       "likes": 4,
       "comments": 0,
       "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
@@ -5394,11 +5424,44 @@
       "channelTitle": "MerakLab"
     },
     {
+      "videoId": "1q45pTyyRFM",
+      "title": "BİM 28 Kasım Aktüel: Binboğa Bal 289 TL ve Broşür Fırsatları",
+      "published": "2026-11-29T10:55:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/1q45pTyyRFM/mqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "fAQYbQJs_Yc",
+      "title": "Migros 5M 19 Kasım Broşürü: I'think LED Yılbaşı Işık 229,95 TL",
+      "published": "2026-11-29T10:15:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/fAQYbQJs_Yc/mqdefault.jpg",
+      "views": 20,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "3iwEt6-Fs3Y",
+      "title": "ŞOK 28-30 Kasım Aktüel: Süper Maylo Tuvalet Kağıdı 199 TL",
+      "published": "2026-11-29T09:34:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/3iwEt6-Fs3Y/mqdefault.jpg",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
       "videoId": "KZ2q8SlbI0o",
       "title": "Migros 19 Kasım - 2 Aralık Aktüel: Kinetex Duş Seti 199,95 TL",
       "published": "2026-11-27T20:04:25Z",
       "thumbnail": "https://i.ytimg.com/vi/KZ2q8SlbI0o/mqdefault.jpg",
-      "views": 908,
+      "views": 930,
       "likes": 1,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5409,7 +5472,7 @@
       "title": "A101 28 Kasım Aktüel: Antebella Kreması 199 TL",
       "published": "2026-11-27T15:51:57Z",
       "thumbnail": "https://i.ytimg.com/vi/RD5-HKEcRZE/mqdefault.jpg",
-      "views": 168,
+      "views": 173,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5420,7 +5483,7 @@
       "title": "BİM 4 Aralık Aktüel: Benante Pasta Tabağı 279 TL",
       "published": "2026-11-27T13:37:22Z",
       "thumbnail": "https://i.ytimg.com/vi/51TeSMxE8u0/mqdefault.jpg",
-      "views": 729,
+      "views": 756,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5431,7 +5494,7 @@
       "title": "BİM 27 Kasım Aktüel: Kidy Dondurma 5 TL ve İndirimli Ürünler",
       "published": "2026-11-27T12:57:38Z",
       "thumbnail": "https://i.ytimg.com/vi/oV8je8Lil4I/mqdefault.jpg",
-      "views": 83,
+      "views": 84,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5442,7 +5505,7 @@
       "title": "ŞOK 28 Kasım Aktüel: Bingo Matik Toz Deterjan 165 TL",
       "published": "2026-11-27T12:03:33Z",
       "thumbnail": "https://i.ytimg.com/vi/HzIJA9vkrhA/mqdefault.jpg",
-      "views": 668,
+      "views": 692,
       "likes": 3,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5453,7 +5516,7 @@
       "title": "Migros 19 Kasım-2 Aralık Aktüel: Solingen Meyve Bıçağı 149,95 TL",
       "published": "2026-11-27T10:04:51Z",
       "thumbnail": "https://i.ytimg.com/vi/DsgyjNXERa8/mqdefault.jpg",
-      "views": 237,
+      "views": 246,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5579,40 +5642,7 @@
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
       "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "D45d7SluaiA",
-      "title": "Migros 19 Kasım Aktüel: Asterion 3'lü Mikrofiber Bez 129,95 TL",
-      "published": "2026-11-26T03:04:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/D45d7SluaiA/mqdefault.jpg",
-      "views": 76,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "oeNHgntF8Lk",
-      "title": "Migros 19 Kasım - 2 Aralık Broşürü: NK Oto Mikrofiber Bez 99,95 TL",
-      "published": "2026-11-26T02:24:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/oeNHgntF8Lk/mqdefault.jpg",
-      "views": 424,
-      "likes": 1,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "1jeIfzCqINg",
-      "title": "Migros 19 Kasım Aktüel: Clear Men Şampuan 159,95 TL",
-      "published": "2026-11-26T01:43:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/1jeIfzCqINg/mqdefault.jpg",
-      "views": 277,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
     }
   ],
-  "lastUpdated": "2026-11-29T02:38:43Z"
+  "lastUpdated": "2026-11-29T10:59:49Z"
 }
