@@ -1300,13 +1300,19 @@
           "subs": 75,
           "views": 164373,
           "videos": 245
+        },
+        {
+          "ts": "2026-11-29T15:54:17Z",
+          "subs": 75,
+          "views": 164373,
+          "videos": 247
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-29T10:59:49Z",
+        "ts": "2026-11-29T15:54:17Z",
         "subs": 75,
         "views": 164373,
-        "videos": 245
+        "videos": 247
       }
     },
     "UCHQHkJNRPYtJtEgdtxCPeZQ": {
@@ -2651,13 +2657,19 @@
           "subs": 7,
           "views": 13847,
           "videos": 33
+        },
+        {
+          "ts": "2026-11-29T15:54:17Z",
+          "subs": 7,
+          "views": 13847,
+          "videos": 34
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-29T10:59:49Z",
+        "ts": "2026-11-29T15:54:17Z",
         "subs": 7,
         "views": 13847,
-        "videos": 33
+        "videos": 34
       }
     },
     "UC0faIhjf4Is3plnq0zEoQoQ": {
@@ -3936,10 +3948,16 @@
           "subs": 0,
           "views": 6,
           "videos": 2
+        },
+        {
+          "ts": "2026-11-29T15:54:17Z",
+          "subs": 0,
+          "views": 6,
+          "videos": 2
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-29T10:59:49Z",
+        "ts": "2026-11-29T15:54:17Z",
         "subs": 0,
         "views": 6,
         "videos": 2
@@ -4501,13 +4519,25 @@
           "subs": 17,
           "views": 20072,
           "videos": 67
+        },
+        {
+          "ts": "2026-11-29T15:54:17Z",
+          "subs": 17,
+          "views": 20072,
+          "videos": 68
+        },
+        {
+          "ts": "2026-11-29T15:54:17Z",
+          "subs": 17,
+          "views": 20072,
+          "videos": 68
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-29T10:59:49Z",
+        "ts": "2026-11-29T15:54:17Z",
         "subs": 17,
         "views": 20072,
-        "videos": 67
+        "videos": 68
       }
     },
     "UCYmOwFfLOjSHENET9FJaGIQ": {
@@ -4730,17 +4760,53 @@
           "subs": 29,
           "views": 58526,
           "videos": 142
+        },
+        {
+          "ts": "2026-11-29T15:54:17Z",
+          "subs": 29,
+          "views": 58526,
+          "videos": 146
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-29T10:59:49Z",
+        "ts": "2026-11-29T15:54:17Z",
         "subs": 29,
         "views": 58526,
-        "videos": 142
+        "videos": 146
+      }
+    },
+    "UCeM_sh0YYj_W1akuuH_MMUQ": {
+      "id": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "title": "VersusLab",
+      "thumbnail": "https://yt3.ggpht.com/MlK-ysHNmdxm0PvSXNsWkpuRIzKQDi-ztHo-h3OEFIVSDkbb8_WHoraH7zR1rDEa-J-kls5x504=s88-c-k-c0x00ffffff-no-rj",
+      "history": [
+        {
+          "ts": "2026-11-29T15:54:17Z",
+          "subs": 7,
+          "views": 15616,
+          "videos": 69
+        }
+      ],
+      "lastSnapshot": {
+        "ts": "2026-11-29T15:54:17Z",
+        "subs": 7,
+        "views": 15616,
+        "videos": 69
       }
     }
   },
   "videos": [
+    {
+      "videoId": "Ew8HFbkbkws",
+      "title": "29 Kasım güncel akaryakıt fiyatları #Shorts",
+      "published": "2026-11-29T14:23:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ew8HFbkbkws/mqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
+      "channelTitle": "Yol Masrafı"
+    },
     {
       "videoId": "8vGMIKYYeHY",
       "title": "11 Kasım güncel akaryakıt fiyatları #Shorts",
@@ -4801,7 +4867,7 @@
       "title": "Benzinde indirim ve Motorine zam! 6 Kasım akaryakıt fiyatları #Shorts",
       "published": "2026-11-06T01:59:18Z",
       "thumbnail": "https://i.ytimg.com/vi/hmRkwkTisTY/mqdefault.jpg",
-      "views": 917,
+      "views": 918,
       "likes": 2,
       "comments": 0,
       "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
@@ -4951,17 +5017,6 @@
       "channelTitle": "Yol Masrafı"
     },
     {
-      "videoId": "DfD1MymJP80",
-      "title": "Benzinde indirim ve Motorine zam! 22 Ekim akaryakıt fiyatları #Shorts",
-      "published": "2026-10-22T00:24:44Z",
-      "thumbnail": "https://i.ytimg.com/vi/DfD1MymJP80/mqdefault.jpg",
-      "views": 568,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
-      "channelTitle": "Yol Masrafı"
-    },
-    {
       "videoId": "veNf0lsDXDE",
       "title": "Hayvan Dostlarım 🐮🦆 | Türkçe Çocuk Şarkısı",
       "published": "2026-10-26T21:26:58Z",
@@ -4984,11 +5039,33 @@
       "channelTitle": "Pufi Kids"
     },
     {
+      "videoId": "S_NCi9DVOa8",
+      "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı #Shorts",
+      "published": "2026-11-29T15:49:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/S_NCi9DVOa8/mqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
+      "channelTitle": "VİP Magazin Gündemi"
+    },
+    {
+      "videoId": "j-95KuRl5p0",
+      "title": "K-Pop yıldızı Taemin İstanbul'da Türk bayrağıyla sahneye çıktı #Shorts",
+      "published": "2026-11-29T15:48:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/j-95KuRl5p0/mqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
+      "channelTitle": "VİP Magazin Gündemi"
+    },
+    {
       "videoId": "ohAhKWCeI5o",
       "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti #Shorts",
       "published": "2026-11-29T10:01:03Z",
       "thumbnail": "https://i.ytimg.com/vi/ohAhKWCeI5o/mqdefault.jpg",
-      "views": 8,
+      "views": 69,
       "likes": 2,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -4999,7 +5076,7 @@
       "title": "Kazım Koyuncu rolüne hazırlık: Cem Yiğit Üzümoğlu 19 kilo verdi #Shorts",
       "published": "2026-11-29T10:00:57Z",
       "thumbnail": "https://i.ytimg.com/vi/MxYeQPmszKE/mqdefault.jpg",
-      "views": 0,
+      "views": 165,
       "likes": 0,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5010,7 +5087,7 @@
       "title": "Mihriban Er yakın dostu Nilüfer Keser'in son anlarını anlattı! 'Benim yanımda vefat etti' #Shorts",
       "published": "2026-11-28T20:32:14Z",
       "thumbnail": "https://i.ytimg.com/vi/PUV5edZWecc/mqdefault.jpg",
-      "views": 1149,
+      "views": 1158,
       "likes": 2,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5021,7 +5098,7 @@
       "title": "48 yıllık eşine son kez baktı: Helalleşemedim #Shorts",
       "published": "2026-11-28T20:32:10Z",
       "thumbnail": "https://i.ytimg.com/vi/Eljokt0BQRU/mqdefault.jpg",
-      "views": 1166,
+      "views": 1179,
       "likes": 3,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5043,7 +5120,7 @@
       "title": "‘Anılar şarkısı kimin?’ krizi çıkmıştı! Ahmet Selçuk İlkan’dan Coşkun Sabah’a zeytin dalı: Gönül kır",
       "published": "2026-11-28T09:57:50Z",
       "thumbnail": "https://i.ytimg.com/vi/OUO9XooSkYo/mqdefault.jpg",
-      "views": 259,
+      "views": 263,
       "likes": 1,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5054,7 +5131,7 @@
       "title": "Oyuncu Kıvanç Kılınç: Barış pratikte toplumsal uzlaşıyla tabana yayılmalı #Shorts",
       "published": "2026-11-27T21:36:47Z",
       "thumbnail": "https://i.ytimg.com/vi/o6Uz8xmDN7s/mqdefault.jpg",
-      "views": 574,
+      "views": 585,
       "likes": 1,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5065,7 +5142,7 @@
       "title": "Ünlülere yönelik ‘uyuşturucu’ soruşturmasında 3 kişinin testi pozitif, 12 kişinin negatif çıktı #Sho",
       "published": "2026-11-27T21:36:41Z",
       "thumbnail": "https://i.ytimg.com/vi/KItStoedtmM/mqdefault.jpg",
-      "views": 1016,
+      "views": 1018,
       "likes": 3,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5076,7 +5153,7 @@
       "title": "Derya Uluğ ve Asil Gök evlendi... Serdar Ortaç'ın düğündeki sorusu gündem oldu: 'Ne buldun bu herift",
       "published": "2026-11-27T10:41:16Z",
       "thumbnail": "https://i.ytimg.com/vi/OreBZyr6n8U/mqdefault.jpg",
-      "views": 1120,
+      "views": 1124,
       "likes": 6,
       "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5087,7 +5164,7 @@
       "title": "Oyuncu Çağla Demir hastanelik oldu! Bodrum'da düşerek omzunu kırdı #Shorts",
       "published": "2026-11-26T21:52:30Z",
       "thumbnail": "https://i.ytimg.com/vi/1frPe1J24Ys/mqdefault.jpg",
-      "views": 315,
+      "views": 316,
       "likes": 1,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5098,7 +5175,7 @@
       "title": "Ahmet Uluçay'ın \"Karpuz Kabuğundan Gemiler Yapmak\" filmi televizyonda yayımlanacak #Shorts",
       "published": "2026-11-26T21:52:22Z",
       "thumbnail": "https://i.ytimg.com/vi/-0mJt38-Rdk/mqdefault.jpg",
-      "views": 206,
+      "views": 210,
       "likes": 1,
       "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5175,40 +5252,469 @@
       "title": "Haftanın dört günü havada: Seray Sever bir İstanbul'da bir Bodrum'da #Shorts",
       "published": "2026-11-25T17:31:36Z",
       "thumbnail": "https://i.ytimg.com/vi/F8kx0rjtQ8o/mqdefault.jpg",
-      "views": 530,
+      "views": 531,
       "likes": 3,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
       "channelTitle": "VİP Magazin Gündemi"
     },
     {
-      "videoId": "AHlCIJPoRLM",
-      "title": "Can Bonomo Oğlu Roman'ı Okuldan Motosikletle Aldı: Eşi Öykü Karayel'in Ödülü İçin Konuştu! #Shorts",
-      "published": "2026-11-25T11:01:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/AHlCIJPoRLM/mqdefault.jpg",
-      "views": 1015,
-      "likes": 6,
+      "videoId": "55OXEXVHz6Q",
+      "title": "Migros 5M 19 Kasım - 2 Aralık Aktüel: Duş Başlığı 299,95 TL",
+      "published": "2026-11-29T15:39:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/55OXEXVHz6Q/mqdefault.jpg",
+      "views": 7,
+      "likes": 0,
       "comments": 0,
-      "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
-      "channelTitle": "VİP Magazin Gündemi"
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
     },
     {
-      "videoId": "chIk8zo24fc",
-      "title": "Ünlülere uyuşturucu operasyonunda yeni dalga: Çok sayıda isim adliyede! Listede Özcan Deniz, Burcu Ö",
-      "published": "2026-11-25T11:01:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/chIk8zo24fc/mqdefault.jpg",
-      "views": 1012,
-      "likes": 4,
+      "videoId": "7RLaw5AkQtU",
+      "title": "A101 3 Aralık Aktüel: Apec Benzinli Moped 46.990 TL",
+      "published": "2026-11-29T14:59:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/7RLaw5AkQtU/mqdefault.jpg",
+      "views": 32,
+      "likes": 0,
       "comments": 0,
-      "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
-      "channelTitle": "VİP Magazin Gündemi"
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "JzZfsHRb--0",
+      "title": "ŞOK 28 Kasım - 1 Aralık Aktüel: Cif Krem 1500 ml 169 TL",
+      "published": "2026-11-29T12:15:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/JzZfsHRb--0/mqdefault.jpg",
+      "views": 73,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "tbOiOXU5Qaw",
+      "title": "BİM 6 Aralık Aktüel: LG 65 İnç Smart TV 46.900 TL",
+      "published": "2026-11-29T11:35:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/tbOiOXU5Qaw/mqdefault.jpg",
+      "views": 54,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "1q45pTyyRFM",
+      "title": "BİM 28 Kasım Aktüel: Binboğa Bal 289 TL ve Broşür Fırsatları",
+      "published": "2026-11-29T10:55:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/1q45pTyyRFM/mqdefault.jpg",
+      "views": 118,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "fAQYbQJs_Yc",
+      "title": "Migros 5M 19 Kasım Broşürü: I'think LED Yılbaşı Işık 229,95 TL",
+      "published": "2026-11-29T10:15:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/fAQYbQJs_Yc/mqdefault.jpg",
+      "views": 61,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "3iwEt6-Fs3Y",
+      "title": "ŞOK 28-30 Kasım Aktüel: Süper Maylo Tuvalet Kağıdı 199 TL",
+      "published": "2026-11-29T09:34:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/3iwEt6-Fs3Y/mqdefault.jpg",
+      "views": 94,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "KZ2q8SlbI0o",
+      "title": "Migros 19 Kasım - 2 Aralık Aktüel: Kinetex Duş Seti 199,95 TL",
+      "published": "2026-11-27T20:04:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/KZ2q8SlbI0o/mqdefault.jpg",
+      "views": 932,
+      "likes": 1,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "RD5-HKEcRZE",
+      "title": "A101 28 Kasım Aktüel: Antebella Kreması 199 TL",
+      "published": "2026-11-27T15:51:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/RD5-HKEcRZE/mqdefault.jpg",
+      "views": 173,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "51TeSMxE8u0",
+      "title": "BİM 4 Aralık Aktüel: Benante Pasta Tabağı 279 TL",
+      "published": "2026-11-27T13:37:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/51TeSMxE8u0/mqdefault.jpg",
+      "views": 784,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "oV8je8Lil4I",
+      "title": "BİM 27 Kasım Aktüel: Kidy Dondurma 5 TL ve İndirimli Ürünler",
+      "published": "2026-11-27T12:57:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/oV8je8Lil4I/mqdefault.jpg",
+      "views": 85,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "HzIJA9vkrhA",
+      "title": "ŞOK 28 Kasım Aktüel: Bingo Matik Toz Deterjan 165 TL",
+      "published": "2026-11-27T12:03:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/HzIJA9vkrhA/mqdefault.jpg",
+      "views": 692,
+      "likes": 3,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "DsgyjNXERa8",
+      "title": "Migros 19 Kasım-2 Aralık Aktüel: Solingen Meyve Bıçağı 149,95 TL",
+      "published": "2026-11-27T10:04:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/DsgyjNXERa8/mqdefault.jpg",
+      "views": 247,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "1AaJDcav3WI",
+      "title": "ŞOK 28 Kasım Aktüel: Çamaşır Makinesi 21.999 TL",
+      "published": "2026-11-26T20:13:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/1AaJDcav3WI/mqdefault.jpg",
+      "views": 25,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "yONfHA6oA24",
+      "title": "A101 26 Kasım Aktüel: Tchibo Kahve Makinesi 12.499 TL",
+      "published": "2026-11-26T12:54:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/yONfHA6oA24/mqdefault.jpg",
+      "views": 16,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "2f4NuCs5W1U",
+      "title": "Migros 26 Kasım Broşürü: Clear 3in1 159,95 TL",
+      "published": "2026-11-26T12:13:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/2f4NuCs5W1U/mqdefault.jpg",
+      "views": 20,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "aEvM8JHfVLA",
+      "title": "Migros 26 Kasım Aktüel: Kinetex Duş Hortumu 129,95 TL",
+      "published": "2026-11-26T11:33:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/aEvM8JHfVLA/mqdefault.jpg",
+      "views": 11,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "CxQXy43X41A",
+      "title": "A101 26 Kasım Aktüel: Xiaomi 15.799 TL, Altus Buzdolabı",
+      "published": "2026-11-26T10:53:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/CxQXy43X41A/mqdefault.jpg",
+      "views": 33,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "k_ILKs4WoXM",
+      "title": "A101 26 Kasım Aktüel: Pati İndirimleri Başladı, Kedi Maması 25 TL",
+      "published": "2026-11-26T10:12:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/k_ILKs4WoXM/mqdefault.jpg",
+      "views": 19,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "gFFt2pY_4GI",
+      "title": "A101 25 Kasım Aktüel: Freedo Dondurma Çeşitleri 77,50 TL",
+      "published": "2026-11-26T06:25:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/gFFt2pY_4GI/mqdefault.jpg",
+      "views": 57,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "pOfCUXCp5qY",
+      "title": "Apple MacBook Air M3 15.3 Review: Is 16 GB RAM Enough?",
+      "published": "2026-11-29T15:17:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/pOfCUXCp5qY/mqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "T_W9-Kacva0",
+      "title": "JBL Tune 510BT Review: 40-Hour Battery in a 160 g Frame",
+      "published": "2026-11-29T14:36:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/T_W9-Kacva0/mqdefault.jpg",
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "aAbMQFeWnTk",
+      "title": "JBL Tune 520BT Review: 57-Hour Battery Life On-Ear Headphones",
+      "published": "2026-11-29T13:55:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/aAbMQFeWnTk/mqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "wrURGJcWVaw",
+      "title": "Samsung Galaxy Tab S10 Lite vs Galaxy Tab S9 FE Comparison",
+      "published": "2026-11-29T13:10:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/wrURGJcWVaw/mqdefault.jpg",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "FsxtpzY1y2Y",
+      "title": "GoPro Hero 12 vs Hero 13 Black: Worth the Upgrade?",
+      "published": "2026-11-29T12:27:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/FsxtpzY1y2Y/mqdefault.jpg",
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "q4_BvZVKcWQ",
+      "title": "iPhone 16 Pro Max vs iPhone 18 Pro Max: Is the Upgrade Worth It?",
+      "published": "2026-11-29T11:45:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/q4_BvZVKcWQ/mqdefault.jpg",
+      "views": 59,
+      "likes": 1,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "Bl5j85mGzm4",
+      "title": "Redmi Note 13 Pro vs Redmi Note 15 Pro Plus",
+      "published": "2026-11-29T11:04:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/Bl5j85mGzm4/mqdefault.jpg",
+      "views": 21,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "WF4N_KO14bY",
+      "title": "JBL Tune 510BT vs JBL Tune 520BT: Battery & Specs Compared",
+      "published": "2026-11-29T10:23:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/WF4N_KO14bY/mqdefault.jpg",
+      "views": 16,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "PwtiAHZKiI0",
+      "title": "iPhone 17 Pro Max vs iPhone 17 Pro: Which Size Should You Buy?",
+      "published": "2026-11-29T09:41:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/PwtiAHZKiI0/mqdefault.jpg",
+      "views": 100,
+      "likes": 2,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "7607FWF0Cro",
+      "title": "Dreame X40 Ultra Review: 12000 Pa Robot Vacuum Power",
+      "published": "2026-11-27T22:35:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/7607FWF0Cro/mqdefault.jpg",
+      "views": 90,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "myE3Hzr6UIM",
+      "title": "DJI Mini 5 Pro vs Mini 4 Pro: The Real Differences",
+      "published": "2026-11-27T21:55:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/myE3Hzr6UIM/mqdefault.jpg",
+      "views": 190,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "-QTVgDwcJJ0",
+      "title": "Dreame X40 Ultra vs Dreame L40 Ultra: Flagship Robot Vacuum Showdown",
+      "published": "2026-11-27T21:15:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/-QTVgDwcJJ0/mqdefault.jpg",
+      "views": 140,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "-MUr6jy40dc",
+      "title": "Canon EOS R6 Mark II vs Mark III: Spec Comparison",
+      "published": "2026-11-27T20:35:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/-MUr6jy40dc/mqdefault.jpg",
+      "views": 248,
+      "likes": 2,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "Gw7JuoPXVTw",
+      "title": "Apple Watch Series 10 vs 11: Battery & Display Showdown",
+      "published": "2026-11-27T19:54:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/Gw7JuoPXVTw/mqdefault.jpg",
+      "views": 145,
+      "likes": 2,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "ZCNvqUn8KCM",
+      "title": "DJI Osmo Action 5 Pro vs Action 6: Huge Battery Upgrade",
+      "published": "2026-11-27T19:09:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZCNvqUn8KCM/mqdefault.jpg",
+      "views": 141,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "MZW-cQbLatk",
+      "title": "Dell XPS 13 Plus vs 9350: Who Actually Wins?",
+      "published": "2026-11-27T01:12:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/MZW-cQbLatk/mqdefault.jpg",
+      "views": 36,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "IO15L4Bsrcc",
+      "title": "Galaxy Z Fold 6 vs Galaxy Z Fold 7: Generational Leap?",
+      "published": "2026-11-27T00:32:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/IO15L4Bsrcc/mqdefault.jpg",
+      "views": 203,
+      "likes": 2,
+      "comments": 1,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "rm7T2HYNW5I",
+      "title": "Samsung Galaxy S24 Ultra vs Galaxy S26 Ultra",
+      "published": "2026-11-26T23:52:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/rm7T2HYNW5I/mqdefault.jpg",
+      "views": 262,
+      "likes": 1,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "ARbXstt3qNo",
+      "title": "iPhone 16 Plus vs 17e: The 4K Twist",
+      "published": "2026-11-26T23:11:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/ARbXstt3qNo/mqdefault.jpg",
+      "views": 191,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "AHNkEB2b49g",
+      "title": "Redmi Note 13 Pro vs 15 Pro: The Battery Shock",
+      "published": "2026-11-26T22:31:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/AHNkEB2b49g/mqdefault.jpg",
+      "views": 88,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "Fvtdm4SVRQo",
+      "title": "İnterneti Yöneten 13 Gizemli Harf! DNS Nasıl Çalışır? #shorts",
+      "published": "2026-11-29T12:09:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/Fvtdm4SVRQo/mqdefault.jpg",
+      "views": 23,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
+      "channelTitle": "MerakLab"
     },
     {
       "videoId": "bylaxAZ2RkU",
       "title": "Avustralya Ordusu Kuşlara Nasıl Yenildi? 🦤 #shorts",
       "published": "2026-11-27T17:01:06Z",
       "thumbnail": "https://i.ytimg.com/vi/bylaxAZ2RkU/mqdefault.jpg",
-      "views": 226,
+      "views": 230,
       "likes": 2,
       "comments": 0,
       "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
@@ -5219,7 +5725,7 @@
       "title": "Bodrum Duvarının Arkasındaki 85 Metrelik Şehir! #shorts",
       "published": "2026-11-27T09:00:49Z",
       "thumbnail": "https://i.ytimg.com/vi/bf9IRHZnIPA/mqdefault.jpg",
-      "views": 175,
+      "views": 176,
       "likes": 2,
       "comments": 0,
       "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
@@ -5411,238 +5917,7 @@
       "comments": 0,
       "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
       "channelTitle": "MerakLab"
-    },
-    {
-      "videoId": "XR2SJZflTrA",
-      "title": "Voyager 1 Dünyadan 25 Milyar Km Uzakta Nasıl İletişim Kuruyor? #shorts",
-      "published": "2026-11-16T17:00:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/XR2SJZflTrA/mqdefault.jpg",
-      "views": 3,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
-      "channelTitle": "MerakLab"
-    },
-    {
-      "videoId": "1q45pTyyRFM",
-      "title": "BİM 28 Kasım Aktüel: Binboğa Bal 289 TL ve Broşür Fırsatları",
-      "published": "2026-11-29T10:55:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/1q45pTyyRFM/mqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "fAQYbQJs_Yc",
-      "title": "Migros 5M 19 Kasım Broşürü: I'think LED Yılbaşı Işık 229,95 TL",
-      "published": "2026-11-29T10:15:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/fAQYbQJs_Yc/mqdefault.jpg",
-      "views": 20,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "3iwEt6-Fs3Y",
-      "title": "ŞOK 28-30 Kasım Aktüel: Süper Maylo Tuvalet Kağıdı 199 TL",
-      "published": "2026-11-29T09:34:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/3iwEt6-Fs3Y/mqdefault.jpg",
-      "views": 1,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "KZ2q8SlbI0o",
-      "title": "Migros 19 Kasım - 2 Aralık Aktüel: Kinetex Duş Seti 199,95 TL",
-      "published": "2026-11-27T20:04:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/KZ2q8SlbI0o/mqdefault.jpg",
-      "views": 930,
-      "likes": 1,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "RD5-HKEcRZE",
-      "title": "A101 28 Kasım Aktüel: Antebella Kreması 199 TL",
-      "published": "2026-11-27T15:51:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/RD5-HKEcRZE/mqdefault.jpg",
-      "views": 173,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "51TeSMxE8u0",
-      "title": "BİM 4 Aralık Aktüel: Benante Pasta Tabağı 279 TL",
-      "published": "2026-11-27T13:37:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/51TeSMxE8u0/mqdefault.jpg",
-      "views": 756,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "oV8je8Lil4I",
-      "title": "BİM 27 Kasım Aktüel: Kidy Dondurma 5 TL ve İndirimli Ürünler",
-      "published": "2026-11-27T12:57:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/oV8je8Lil4I/mqdefault.jpg",
-      "views": 84,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "HzIJA9vkrhA",
-      "title": "ŞOK 28 Kasım Aktüel: Bingo Matik Toz Deterjan 165 TL",
-      "published": "2026-11-27T12:03:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/HzIJA9vkrhA/mqdefault.jpg",
-      "views": 692,
-      "likes": 3,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "DsgyjNXERa8",
-      "title": "Migros 19 Kasım-2 Aralık Aktüel: Solingen Meyve Bıçağı 149,95 TL",
-      "published": "2026-11-27T10:04:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/DsgyjNXERa8/mqdefault.jpg",
-      "views": 246,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "1AaJDcav3WI",
-      "title": "ŞOK 28 Kasım Aktüel: Çamaşır Makinesi 21.999 TL",
-      "published": "2026-11-26T20:13:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/1AaJDcav3WI/mqdefault.jpg",
-      "views": 25,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "yONfHA6oA24",
-      "title": "A101 26 Kasım Aktüel: Tchibo Kahve Makinesi 12.499 TL",
-      "published": "2026-11-26T12:54:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/yONfHA6oA24/mqdefault.jpg",
-      "views": 15,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "2f4NuCs5W1U",
-      "title": "Migros 26 Kasım Broşürü: Clear 3in1 159,95 TL",
-      "published": "2026-11-26T12:13:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/2f4NuCs5W1U/mqdefault.jpg",
-      "views": 20,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "aEvM8JHfVLA",
-      "title": "Migros 26 Kasım Aktüel: Kinetex Duş Hortumu 129,95 TL",
-      "published": "2026-11-26T11:33:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/aEvM8JHfVLA/mqdefault.jpg",
-      "views": 11,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "CxQXy43X41A",
-      "title": "A101 26 Kasım Aktüel: Xiaomi 15.799 TL, Altus Buzdolabı",
-      "published": "2026-11-26T10:53:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/CxQXy43X41A/mqdefault.jpg",
-      "views": 33,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "k_ILKs4WoXM",
-      "title": "A101 26 Kasım Aktüel: Pati İndirimleri Başladı, Kedi Maması 25 TL",
-      "published": "2026-11-26T10:12:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/k_ILKs4WoXM/mqdefault.jpg",
-      "views": 19,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "gFFt2pY_4GI",
-      "title": "A101 25 Kasım Aktüel: Freedo Dondurma Çeşitleri 77,50 TL",
-      "published": "2026-11-26T06:25:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/gFFt2pY_4GI/mqdefault.jpg",
-      "views": 57,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "z4kK-IDWbgY",
-      "title": "BİM 2 Aralık Aktüel: PlayStation 5 49.000 TL ve Şömine Isıtıcı",
-      "published": "2026-11-26T05:45:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/z4kK-IDWbgY/mqdefault.jpg",
-      "views": 264,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "MWO1SNoCRiQ",
-      "title": "BİM 1 Aralık Aktüel: Pastavilla Makarna 26 TL",
-      "published": "2026-11-26T05:04:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/MWO1SNoCRiQ/mqdefault.jpg",
-      "views": 662,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "Fn6yDHl1oRI",
-      "title": "BİM 29 Kasım Aktüel: Kumtel XXL Midi Fırın 3.490 TL",
-      "published": "2026-11-26T04:24:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/Fn6yDHl1oRI/mqdefault.jpg",
-      "views": 421,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "vGN_WAkEasA",
-      "title": "Migros 19 Kasım - 2 Aralık Broşürü: Tadelle 3'lü Paket 129,90 TL",
-      "published": "2026-11-26T03:44:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/vGN_WAkEasA/mqdefault.jpg",
-      "views": 163,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
     }
   ],
-  "lastUpdated": "2026-11-29T10:59:49Z"
+  "lastUpdated": "2026-11-29T15:54:17Z"
 }
