@@ -1324,12 +1324,18 @@
           "subs": 78,
           "views": 166948,
           "videos": 248
+        },
+        {
+          "ts": "2026-11-30T10:17:44Z",
+          "subs": 78,
+          "views": 168631,
+          "videos": 248
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-30T01:20:50Z",
+        "ts": "2026-11-30T10:17:44Z",
         "subs": 78,
-        "views": 166948,
+        "views": 168631,
         "videos": 248
       }
     },
@@ -2699,13 +2705,19 @@
           "subs": 7,
           "views": 13848,
           "videos": 34
+        },
+        {
+          "ts": "2026-11-30T10:17:44Z",
+          "subs": 7,
+          "views": 13981,
+          "videos": 35
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-30T01:20:50Z",
+        "ts": "2026-11-30T10:17:44Z",
         "subs": 7,
-        "views": 13848,
-        "videos": 34
+        "views": 13981,
+        "videos": 35
       }
     },
     "UC0faIhjf4Is3plnq0zEoQoQ": {
@@ -4008,10 +4020,16 @@
           "subs": 0,
           "views": 6,
           "videos": 2
+        },
+        {
+          "ts": "2026-11-30T10:17:44Z",
+          "subs": 0,
+          "views": 6,
+          "videos": 2
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-30T01:20:50Z",
+        "ts": "2026-11-30T10:17:44Z",
         "subs": 0,
         "views": 6,
         "videos": 2
@@ -4621,13 +4639,25 @@
           "subs": 17,
           "views": 20083,
           "videos": 69
+        },
+        {
+          "ts": "2026-11-30T10:17:44Z",
+          "subs": 17,
+          "views": 20301,
+          "videos": 70
+        },
+        {
+          "ts": "2026-11-30T10:17:44Z",
+          "subs": 17,
+          "views": 20301,
+          "videos": 70
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-30T01:20:50Z",
+        "ts": "2026-11-30T10:17:44Z",
         "subs": 17,
-        "views": 20083,
-        "videos": 69
+        "views": 20301,
+        "videos": 70
       }
     },
     "UCYmOwFfLOjSHENET9FJaGIQ": {
@@ -4874,12 +4904,18 @@
           "subs": 29,
           "views": 58704,
           "videos": 149
+        },
+        {
+          "ts": "2026-11-30T10:17:44Z",
+          "subs": 29,
+          "views": 60891,
+          "videos": 149
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-30T01:20:50Z",
+        "ts": "2026-11-30T10:17:44Z",
         "subs": 29,
-        "views": 58704,
+        "views": 60891,
         "videos": 149
       }
     },
@@ -4911,23 +4947,40 @@
           "subs": 7,
           "views": 15875,
           "videos": 82
+        },
+        {
+          "ts": "2026-11-30T10:17:44Z",
+          "subs": 7,
+          "views": 16975,
+          "videos": 91
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-11-30T01:20:50Z",
+        "ts": "2026-11-30T10:17:44Z",
         "subs": 7,
-        "views": 15875,
-        "videos": 82
+        "views": 16975,
+        "videos": 91
       }
     }
   },
   "videos": [
     {
+      "videoId": "NKHAQVymwms",
+      "title": "30 Kasım güncel akaryakıt fiyatları #Shorts",
+      "published": "2026-11-30T03:04:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/NKHAQVymwms/mqdefault.jpg",
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
+      "channelTitle": "Yol Masrafı"
+    },
+    {
       "videoId": "Ew8HFbkbkws",
       "title": "29 Kasım güncel akaryakıt fiyatları #Shorts",
       "published": "2026-11-29T14:23:25Z",
       "thumbnail": "https://i.ytimg.com/vi/Ew8HFbkbkws/mqdefault.jpg",
-      "views": 135,
+      "views": 153,
       "likes": 0,
       "comments": 0,
       "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
@@ -5132,17 +5185,6 @@
       "channelTitle": "Yol Masrafı"
     },
     {
-      "videoId": "tJqzyR_YUcc",
-      "title": "23 Ekim güncel akaryakıt fiyatları #Shorts",
-      "published": "2026-10-23T00:22:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/tJqzyR_YUcc/mqdefault.jpg",
-      "views": 589,
-      "likes": 1,
-      "comments": 0,
-      "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
-      "channelTitle": "Yol Masrafı"
-    },
-    {
       "videoId": "veNf0lsDXDE",
       "title": "Hayvan Dostlarım 🐮🦆 | Türkçe Çocuk Şarkısı",
       "published": "2026-10-26T21:26:58Z",
@@ -5169,7 +5211,7 @@
       "title": "Mustafa Keser'den 48 yıllık eşi Nilüfer Keser'e son veda. \"Sırayı bozdu, benden önce gitmemeliydi\" #",
       "published": "2026-11-29T20:52:57Z",
       "thumbnail": "https://i.ytimg.com/vi/MSK-2CO7xZE/mqdefault.jpg",
-      "views": 1003,
+      "views": 1041,
       "likes": 6,
       "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5180,9 +5222,9 @@
       "title": "Derin Mermerci'den yalı açıklaması: Ekmeğe muhtaç kalsam yine de satmam #Shorts",
       "published": "2026-11-29T20:52:55Z",
       "thumbnail": "https://i.ytimg.com/vi/micah6rjqKs/mqdefault.jpg",
-      "views": 172,
+      "views": 176,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
       "channelTitle": "VİP Magazin Gündemi"
     },
@@ -5191,7 +5233,7 @@
       "title": "Yavuz Bingöl ameliyat olamadı: Eşi sağlık durumunu açıkladı #Shorts",
       "published": "2026-11-29T15:49:09Z",
       "thumbnail": "https://i.ytimg.com/vi/S_NCi9DVOa8/mqdefault.jpg",
-      "views": 1077,
+      "views": 1079,
       "likes": 3,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5202,7 +5244,7 @@
       "title": "K-Pop yıldızı Taemin İstanbul'da Türk bayrağıyla sahneye çıktı #Shorts",
       "published": "2026-11-29T15:48:29Z",
       "thumbnail": "https://i.ytimg.com/vi/j-95KuRl5p0/mqdefault.jpg",
-      "views": 145,
+      "views": 159,
       "likes": 6,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5213,7 +5255,7 @@
       "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti #Shorts",
       "published": "2026-11-29T10:01:03Z",
       "thumbnail": "https://i.ytimg.com/vi/ohAhKWCeI5o/mqdefault.jpg",
-      "views": 101,
+      "views": 103,
       "likes": 2,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5224,7 +5266,7 @@
       "title": "Kazım Koyuncu rolüne hazırlık: Cem Yiğit Üzümoğlu 19 kilo verdi #Shorts",
       "published": "2026-11-29T10:00:57Z",
       "thumbnail": "https://i.ytimg.com/vi/MxYeQPmszKE/mqdefault.jpg",
-      "views": 196,
+      "views": 197,
       "likes": 0,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5235,7 +5277,7 @@
       "title": "Mihriban Er yakın dostu Nilüfer Keser'in son anlarını anlattı! 'Benim yanımda vefat etti' #Shorts",
       "published": "2026-11-28T20:32:14Z",
       "thumbnail": "https://i.ytimg.com/vi/PUV5edZWecc/mqdefault.jpg",
-      "views": 1169,
+      "views": 1170,
       "likes": 2,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5246,7 +5288,7 @@
       "title": "48 yıllık eşine son kez baktı: Helalleşemedim #Shorts",
       "published": "2026-11-28T20:32:10Z",
       "thumbnail": "https://i.ytimg.com/vi/Eljokt0BQRU/mqdefault.jpg",
-      "views": 1179,
+      "views": 1180,
       "likes": 3,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5257,7 +5299,7 @@
       "title": "Yahudi asıllı şarkıcı Linet'ten İsrail'e tepki! 'Zulüm bizdense ben bizden değilim' #Shorts",
       "published": "2026-11-28T09:57:58Z",
       "thumbnail": "https://i.ytimg.com/vi/ALJPPsN1vlY/mqdefault.jpg",
-      "views": 1010,
+      "views": 1025,
       "likes": 1,
       "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5279,7 +5321,7 @@
       "title": "Oyuncu Kıvanç Kılınç: Barış pratikte toplumsal uzlaşıyla tabana yayılmalı #Shorts",
       "published": "2026-11-27T21:36:47Z",
       "thumbnail": "https://i.ytimg.com/vi/o6Uz8xmDN7s/mqdefault.jpg",
-      "views": 619,
+      "views": 625,
       "likes": 1,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5290,7 +5332,7 @@
       "title": "Ünlülere yönelik ‘uyuşturucu’ soruşturmasında 3 kişinin testi pozitif, 12 kişinin negatif çıktı #Sho",
       "published": "2026-11-27T21:36:41Z",
       "thumbnail": "https://i.ytimg.com/vi/KItStoedtmM/mqdefault.jpg",
-      "views": 1021,
+      "views": 1022,
       "likes": 3,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5301,7 +5343,7 @@
       "title": "Derya Uluğ ve Asil Gök evlendi... Serdar Ortaç'ın düğündeki sorusu gündem oldu: 'Ne buldun bu herift",
       "published": "2026-11-27T10:41:16Z",
       "thumbnail": "https://i.ytimg.com/vi/OreBZyr6n8U/mqdefault.jpg",
-      "views": 1127,
+      "views": 1128,
       "likes": 6,
       "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5323,7 +5365,7 @@
       "title": "Ahmet Uluçay'ın \"Karpuz Kabuğundan Gemiler Yapmak\" filmi televizyonda yayımlanacak #Shorts",
       "published": "2026-11-26T21:52:22Z",
       "thumbnail": "https://i.ytimg.com/vi/-0mJt38-Rdk/mqdefault.jpg",
-      "views": 221,
+      "views": 224,
       "likes": 1,
       "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5345,7 +5387,7 @@
       "title": "Mustafa Keser'in eşi Nilüfer Keser vefat etti! Nilüfer Keser neden öldü, hastalığı neydi, kaç yaşınd",
       "published": "2026-11-26T17:13:49Z",
       "thumbnail": "https://i.ytimg.com/vi/2eRsGUk0s84/mqdefault.jpg",
-      "views": 1054,
+      "views": 1055,
       "likes": 11,
       "comments": 1,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -5385,12 +5427,23 @@
       "channelTitle": "VİP Magazin Gündemi"
     },
     {
+      "videoId": "08i346VEPLM",
+      "title": "Proxy Nedir ve Nasıl Çalışır? İnternette Kimliğinizi Nasıl Gizler? #shorts",
+      "published": "2026-11-30T09:00:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/08i346VEPLM/mqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
+      "channelTitle": "MerakLab"
+    },
+    {
       "videoId": "An1V7Wscr-A",
       "title": "VPN Gerçekten Gizli Tutuyor mu? 🔒 #shorts",
       "published": "2026-11-29T17:00:54Z",
       "thumbnail": "https://i.ytimg.com/vi/An1V7Wscr-A/mqdefault.jpg",
-      "views": 139,
-      "likes": 3,
+      "views": 154,
+      "likes": 4,
       "comments": 0,
       "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
       "channelTitle": "MerakLab"
@@ -5400,7 +5453,7 @@
       "title": "İnterneti Yöneten 13 Gizemli Harf! DNS Nasıl Çalışır? #shorts",
       "published": "2026-11-29T12:09:05Z",
       "thumbnail": "https://i.ytimg.com/vi/Fvtdm4SVRQo/mqdefault.jpg",
-      "views": 64,
+      "views": 68,
       "likes": 2,
       "comments": 0,
       "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
@@ -5594,22 +5647,11 @@
       "channelTitle": "MerakLab"
     },
     {
-      "videoId": "o1rO0ye_6Co",
-      "title": "PS5 Pro Neden GTA 6'yı 60 FPS Çalıştıramaz? #shorts",
-      "published": "2026-11-17T09:00:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/o1rO0ye_6Co/mqdefault.jpg",
-      "views": 717,
-      "likes": 6,
-      "comments": 0,
-      "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
-      "channelTitle": "MerakLab"
-    },
-    {
       "videoId": "F_-Sc8OWPII",
       "title": "Migros 29 Kasım Aktüel: Nescafe Gold 179 TL, Coca-Cola 179 TL",
       "published": "2026-11-29T20:51:15Z",
       "thumbnail": "https://i.ytimg.com/vi/F_-Sc8OWPII/mqdefault.jpg",
-      "views": 12,
+      "views": 18,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5620,7 +5662,7 @@
       "title": "Migros 29 Kasım Broşür: Yudum Sızma Zeytinyağı 1.099,95 TL",
       "published": "2026-11-29T20:10:41Z",
       "thumbnail": "https://i.ytimg.com/vi/4im3oXHz3s4/mqdefault.jpg",
-      "views": 16,
+      "views": 22,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5631,7 +5673,7 @@
       "title": "A101 2 Aralık Aktüel: Algida Usta Usulü 250 TL",
       "published": "2026-11-29T19:13:05Z",
       "thumbnail": "https://i.ytimg.com/vi/2avzuMLUKI4/mqdefault.jpg",
-      "views": 32,
+      "views": 44,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5642,7 +5684,7 @@
       "title": "Migros 5M 19 Kasım - 2 Aralık Aktüel: Duş Başlığı 299,95 TL",
       "published": "2026-11-29T15:39:44Z",
       "thumbnail": "https://i.ytimg.com/vi/55OXEXVHz6Q/mqdefault.jpg",
-      "views": 248,
+      "views": 272,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5653,7 +5695,7 @@
       "title": "A101 3 Aralık Aktüel: Apec Benzinli Moped 46.990 TL",
       "published": "2026-11-29T14:59:29Z",
       "thumbnail": "https://i.ytimg.com/vi/7RLaw5AkQtU/mqdefault.jpg",
-      "views": 366,
+      "views": 413,
       "likes": 1,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5664,7 +5706,7 @@
       "title": "ŞOK 28 Kasım - 1 Aralık Aktüel: Cif Krem 1500 ml 169 TL",
       "published": "2026-11-29T12:15:51Z",
       "thumbnail": "https://i.ytimg.com/vi/JzZfsHRb--0/mqdefault.jpg",
-      "views": 250,
+      "views": 294,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5675,7 +5717,7 @@
       "title": "BİM 6 Aralık Aktüel: LG 65 İnç Smart TV 46.900 TL",
       "published": "2026-11-29T11:35:30Z",
       "thumbnail": "https://i.ytimg.com/vi/tbOiOXU5Qaw/mqdefault.jpg",
-      "views": 210,
+      "views": 251,
       "likes": 1,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5686,7 +5728,7 @@
       "title": "BİM 28 Kasım Aktüel: Binboğa Bal 289 TL ve Broşür Fırsatları",
       "published": "2026-11-29T10:55:22Z",
       "thumbnail": "https://i.ytimg.com/vi/1q45pTyyRFM/mqdefault.jpg",
-      "views": 432,
+      "views": 491,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5697,7 +5739,7 @@
       "title": "Migros 5M 19 Kasım Broşürü: I'think LED Yılbaşı Işık 229,95 TL",
       "published": "2026-11-29T10:15:05Z",
       "thumbnail": "https://i.ytimg.com/vi/fAQYbQJs_Yc/mqdefault.jpg",
-      "views": 174,
+      "views": 196,
       "likes": 1,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5708,7 +5750,7 @@
       "title": "ŞOK 28-30 Kasım Aktüel: Süper Maylo Tuvalet Kağıdı 199 TL",
       "published": "2026-11-29T09:34:48Z",
       "thumbnail": "https://i.ytimg.com/vi/3iwEt6-Fs3Y/mqdefault.jpg",
-      "views": 324,
+      "views": 371,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5763,7 +5805,7 @@
       "title": "ŞOK 28 Kasım Aktüel: Bingo Matik Toz Deterjan 165 TL",
       "published": "2026-11-27T12:03:33Z",
       "thumbnail": "https://i.ytimg.com/vi/HzIJA9vkrhA/mqdefault.jpg",
-      "views": 720,
+      "views": 724,
       "likes": 3,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -5825,11 +5867,110 @@
       "channelTitle": "İndirimLab"
     },
     {
+      "videoId": "MrHvZWLlFp8",
+      "title": "MacBook Air M4 vs M5: The 1-Gen Difference",
+      "published": "2026-11-30T06:59:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/MrHvZWLlFp8/mqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "rYwoZEPTi5Q",
+      "title": "Ryzen 7 9800X3D vs Ryzen 9 9950X3D: The X3D Showdown",
+      "published": "2026-11-30T06:19:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/rYwoZEPTi5Q/mqdefault.jpg",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "upen4VgqE4k",
+      "title": "Intel i9-14900K vs AMD Ryzen 7 7800X3D: Spec Comparison",
+      "published": "2026-11-30T05:39:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/upen4VgqE4k/mqdefault.jpg",
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "C-4zfPyJe98",
+      "title": "DJI Osmo Action 6 Review: Best Compact Action Cam?",
+      "published": "2026-11-30T04:59:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/C-4zfPyJe98/mqdefault.jpg",
+      "views": 16,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "rTTbrHjXJ90",
+      "title": "iPhone 16 Review: 48 MP Camera, 4K 60 fps Video, 3561 mAh Battery",
+      "published": "2026-11-30T04:18:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/rTTbrHjXJ90/mqdefault.jpg",
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "sGxbf9_-LCs",
+      "title": "Apple iPhone 15 Review: Compact Powerhouse?",
+      "published": "2026-11-30T03:38:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/sGxbf9_-LCs/mqdefault.jpg",
+      "views": 8,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "d5FvF4nHU1o",
+      "title": "Samsung M8 32-inch 4K Monitor Review: Who Is It For?",
+      "published": "2026-11-30T02:58:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/d5FvF4nHU1o/mqdefault.jpg",
+      "views": 24,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "Ra63uPQJP7A",
+      "title": "Xiaomi Redmi Pad 2 Review: Smooth Screen and Great Battery",
+      "published": "2026-11-30T02:18:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ra63uPQJP7A/mqdefault.jpg",
+      "views": 28,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
+      "videoId": "0jpFla2qbXc",
+      "title": "Samsung Galaxy Tab A11 Plus Review: Budget Tablet Specs",
+      "published": "2026-11-30T01:37:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/0jpFla2qbXc/mqdefault.jpg",
+      "views": 76,
+      "likes": 1,
+      "comments": 0,
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
+    },
+    {
       "videoId": "colc8ffuLbU",
       "title": "Honor Pad V9 Review: Big Battery & 144Hz Display",
       "published": "2026-11-30T00:57:48Z",
       "thumbnail": "https://i.ytimg.com/vi/colc8ffuLbU/mqdefault.jpg",
-      "views": 1,
+      "views": 8,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -5840,7 +5981,7 @@
       "title": "Honor Pad 10 Review: Big Screen, Bigger Battery",
       "published": "2026-11-30T00:17:31Z",
       "thumbnail": "https://i.ytimg.com/vi/TWmhRI104RM/mqdefault.jpg",
-      "views": 0,
+      "views": 19,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -5851,7 +5992,7 @@
       "title": "Samsung Galaxy Tab S10 Lite 5G Review: 90 Hz & 8000 mAh Battery",
       "published": "2026-11-29T23:37:13Z",
       "thumbnail": "https://i.ytimg.com/vi/s1dYfzmfOK4/mqdefault.jpg",
-      "views": 1,
+      "views": 39,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -5862,7 +6003,7 @@
       "title": "MacBook Air M3 15.3 vs MacBook Air M4 13.6: Which Should You Buy?",
       "published": "2026-11-29T22:57:07Z",
       "thumbnail": "https://i.ytimg.com/vi/QXQEMHq3LcA/mqdefault.jpg",
-      "views": 1,
+      "views": 9,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -5873,7 +6014,7 @@
       "title": "Tab S9 FE vs S10 FE: The 2025 Upgrade",
       "published": "2026-11-29T22:17:04Z",
       "thumbnail": "https://i.ytimg.com/vi/kWUmYTg1sy0/mqdefault.jpg",
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -5884,7 +6025,7 @@
       "title": "JBL Tune 510BT vs Sony WH-CH520: Battery & Weight Showdown",
       "published": "2026-11-29T21:36:48Z",
       "thumbnail": "https://i.ytimg.com/vi/lQNlOrdYXWs/mqdefault.jpg",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -5895,7 +6036,7 @@
       "title": "GoPro Hero 12 vs DJI Action 4: Action Cam Comparison",
       "published": "2026-11-29T20:56:48Z",
       "thumbnail": "https://i.ytimg.com/vi/s-pPXpop-vM/mqdefault.jpg",
-      "views": 3,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -5906,7 +6047,7 @@
       "title": "iPhone 16 vs 17: 128GB vs 256GB Truth",
       "published": "2026-11-29T20:16:13Z",
       "thumbnail": "https://i.ytimg.com/vi/MVfpEASPPkc/mqdefault.jpg",
-      "views": 3,
+      "views": 8,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -5917,7 +6058,7 @@
       "title": "Is 43 Inches 4K Actually Worth It? Samsung M7 Review",
       "published": "2026-11-29T19:36:04Z",
       "thumbnail": "https://i.ytimg.com/vi/gnOf_QC-1Uw/mqdefault.jpg",
-      "views": 24,
+      "views": 51,
       "likes": 1,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -5928,7 +6069,7 @@
       "title": "Intel i9-14900K vs AMD Ryzen 7 9800X3D: Specs Compared",
       "published": "2026-11-29T18:32:01Z",
       "thumbnail": "https://i.ytimg.com/vi/7cVvxLSAjk8/mqdefault.jpg",
-      "views": 5,
+      "views": 22,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -5939,111 +6080,12 @@
       "title": "Xiaomi Redmi Note 13 Pro vs Redmi Note 14 Pro",
       "published": "2026-11-29T17:38:16Z",
       "thumbnail": "https://i.ytimg.com/vi/PaYoMKP6SRk/mqdefault.jpg",
-      "views": 55,
-      "likes": 1,
-      "comments": 0,
-      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
-      "channelTitle": "VersusLab"
-    },
-    {
-      "videoId": "ed5gzI7q9nE",
-      "title": "Apple Watch Series 9 vs Series 12: Worth the Upgrade?",
-      "published": "2026-11-29T16:51:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/ed5gzI7q9nE/mqdefault.jpg",
-      "views": 39,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
-      "channelTitle": "VersusLab"
-    },
-    {
-      "videoId": "SiUb1LxBvz8",
-      "title": "Lenovo IdeaPad Slim 3 14AMN8 Review",
-      "published": "2026-11-29T16:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/SiUb1LxBvz8/mqdefault.jpg",
-      "views": 42,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
-      "channelTitle": "VersusLab"
-    },
-    {
-      "videoId": "pOfCUXCp5qY",
-      "title": "Apple MacBook Air M3 15.3 Review: Is 16 GB RAM Enough?",
-      "published": "2026-11-29T15:17:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/pOfCUXCp5qY/mqdefault.jpg",
-      "views": 35,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
-      "channelTitle": "VersusLab"
-    },
-    {
-      "videoId": "T_W9-Kacva0",
-      "title": "JBL Tune 510BT Review: 40-Hour Battery in a 160 g Frame",
-      "published": "2026-11-29T14:36:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/T_W9-Kacva0/mqdefault.jpg",
-      "views": 40,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
-      "channelTitle": "VersusLab"
-    },
-    {
-      "videoId": "aAbMQFeWnTk",
-      "title": "JBL Tune 520BT Review: 57-Hour Battery Life On-Ear Headphones",
-      "published": "2026-11-29T13:55:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/aAbMQFeWnTk/mqdefault.jpg",
-      "views": 10,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
-      "channelTitle": "VersusLab"
-    },
-    {
-      "videoId": "wrURGJcWVaw",
-      "title": "Samsung Galaxy Tab S10 Lite vs Galaxy Tab S9 FE Comparison",
-      "published": "2026-11-29T13:10:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/wrURGJcWVaw/mqdefault.jpg",
-      "views": 123,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
-      "channelTitle": "VersusLab"
-    },
-    {
-      "videoId": "FsxtpzY1y2Y",
-      "title": "GoPro Hero 12 vs Hero 13 Black: Worth the Upgrade?",
-      "published": "2026-11-29T12:27:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/FsxtpzY1y2Y/mqdefault.jpg",
-      "views": 63,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
-      "channelTitle": "VersusLab"
-    },
-    {
-      "videoId": "q4_BvZVKcWQ",
-      "title": "iPhone 16 Pro Max vs iPhone 18 Pro Max: Is the Upgrade Worth It?",
-      "published": "2026-11-29T11:45:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/q4_BvZVKcWQ/mqdefault.jpg",
-      "views": 133,
-      "likes": 1,
-      "comments": 0,
-      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
-      "channelTitle": "VersusLab"
-    },
-    {
-      "videoId": "Bl5j85mGzm4",
-      "title": "Redmi Note 13 Pro vs Redmi Note 15 Pro Plus",
-      "published": "2026-11-29T11:04:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/Bl5j85mGzm4/mqdefault.jpg",
-      "views": 57,
+      "views": 72,
       "likes": 1,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
       "channelTitle": "VersusLab"
     }
   ],
-  "lastUpdated": "2026-11-30T01:20:50Z"
+  "lastUpdated": "2026-11-30T10:17:44Z"
 }
