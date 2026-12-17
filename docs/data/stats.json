@@ -1534,12 +1534,18 @@
           "subs": 108,
           "views": 230275,
           "videos": 339
+        },
+        {
+          "ts": "2026-12-17T19:32:01Z",
+          "subs": 108,
+          "views": 231748,
+          "videos": 339
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-12-17T14:53:46Z",
+        "ts": "2026-12-17T19:32:01Z",
         "subs": 108,
-        "views": 230275,
+        "views": 231748,
         "videos": 339
       }
     },
@@ -3119,10 +3125,16 @@
           "subs": 12,
           "views": 19744,
           "videos": 51
+        },
+        {
+          "ts": "2026-12-17T19:32:01Z",
+          "subs": 12,
+          "views": 19744,
+          "videos": 51
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-12-17T14:53:46Z",
+        "ts": "2026-12-17T19:32:01Z",
         "subs": 12,
         "views": 19744,
         "videos": 51
@@ -4638,10 +4650,16 @@
           "subs": 0,
           "views": 6,
           "videos": 2
+        },
+        {
+          "ts": "2026-12-17T19:32:01Z",
+          "subs": 0,
+          "views": 6,
+          "videos": 2
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-12-17T14:53:46Z",
+        "ts": "2026-12-17T19:32:01Z",
         "subs": 0,
         "views": 6,
         "videos": 2
@@ -5671,13 +5689,25 @@
           "subs": 19,
           "views": 26443,
           "videos": 99
+        },
+        {
+          "ts": "2026-12-17T19:32:01Z",
+          "subs": 19,
+          "views": 26443,
+          "videos": 100
+        },
+        {
+          "ts": "2026-12-17T19:32:01Z",
+          "subs": 19,
+          "views": 26443,
+          "videos": 100
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-12-17T14:53:46Z",
+        "ts": "2026-12-17T19:32:01Z",
         "subs": 19,
         "views": 26443,
-        "videos": 99
+        "videos": 100
       }
     },
     "UCYmOwFfLOjSHENET9FJaGIQ": {
@@ -6134,13 +6164,19 @@
           "subs": 52,
           "views": 105615,
           "videos": 243
+        },
+        {
+          "ts": "2026-12-17T19:32:01Z",
+          "subs": 53,
+          "views": 105667,
+          "videos": 246
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-12-17T14:53:46Z",
-        "subs": 52,
-        "views": 105615,
-        "videos": 243
+        "ts": "2026-12-17T19:32:01Z",
+        "subs": 53,
+        "views": 105667,
+        "videos": 246
       }
     },
     "UCeM_sh0YYj_W1akuuH_MMUQ": {
@@ -6381,13 +6417,19 @@
           "subs": 8,
           "views": 29707,
           "videos": 130
+        },
+        {
+          "ts": "2026-12-17T19:32:01Z",
+          "subs": 8,
+          "views": 29926,
+          "videos": 131
         }
       ],
       "lastSnapshot": {
-        "ts": "2026-12-17T14:53:46Z",
+        "ts": "2026-12-17T19:32:01Z",
         "subs": 8,
-        "views": 29707,
-        "videos": 130
+        "views": 29926,
+        "videos": 131
       }
     }
   },
@@ -6397,7 +6439,7 @@
       "title": "Benzinde indirim ve Motorinde indirim! 17 Aralık akaryakıt fiyatları #Shorts",
       "published": "2026-12-17T02:01:43Z",
       "thumbnail": "https://i.ytimg.com/vi/aXiqXRlkHyc/mqdefault.jpg",
-      "views": 102,
+      "views": 141,
       "likes": 0,
       "comments": 0,
       "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
@@ -6408,7 +6450,7 @@
       "title": "Benzine zam ve Motorine zam! 16 Aralık akaryakıt fiyatları #Shorts",
       "published": "2026-12-16T09:41:49Z",
       "thumbnail": "https://i.ytimg.com/vi/bGbRiOiWHOI/mqdefault.jpg",
-      "views": 396,
+      "views": 413,
       "likes": 0,
       "comments": 0,
       "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
@@ -6419,7 +6461,7 @@
       "title": "Benzinde indirim ve Motorinde indirim! 15 Aralık akaryakıt fiyatları #Shorts",
       "published": "2026-12-15T15:53:30Z",
       "thumbnail": "https://i.ytimg.com/vi/gkyobUR12dY/mqdefault.jpg",
-      "views": 595,
+      "views": 596,
       "likes": 0,
       "comments": 0,
       "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
@@ -6430,7 +6472,7 @@
       "title": "İstanbul'dan Ankara'ya giderken ne yenir? #Shorts",
       "published": "2026-12-15T06:41:35Z",
       "thumbnail": "https://i.ytimg.com/vi/MvKpt-zfFrY/mqdefault.jpg",
-      "views": 1154,
+      "views": 1151,
       "likes": 3,
       "comments": 0,
       "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
@@ -6441,7 +6483,7 @@
       "title": "14 Aralık güncel akaryakıt fiyatları #Shorts",
       "published": "2026-12-14T09:48:20Z",
       "thumbnail": "https://i.ytimg.com/vi/PLnHuNH80Aw/mqdefault.jpg",
-      "views": 326,
+      "views": 327,
       "likes": 0,
       "comments": 0,
       "channelId": "UCHQHkJNRPYtJtEgdtxCPeZQ",
@@ -6639,8 +6681,8 @@
       "title": "Pelin Karahan'dan Kavak Yelleri İtirafı! \"Hala Aslı Diye Sesleniyorlar, Duygulanıyorum\" #Shorts",
       "published": "2026-12-17T13:38:53Z",
       "thumbnail": "https://i.ytimg.com/vi/vmysissuqGM/mqdefault.jpg",
-      "views": 24,
-      "likes": 0,
+      "views": 311,
+      "likes": 2,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
       "channelTitle": "VİP Magazin Gündemi"
@@ -6650,8 +6692,8 @@
       "title": "New York Times, yılın komedi performanslarını seçti: 'Otoriterliğe en iyi yanıt' Deniz Göktaş'tan #S",
       "published": "2026-12-17T13:38:47Z",
       "thumbnail": "https://i.ytimg.com/vi/n8pPWZySzoU/mqdefault.jpg",
-      "views": 17,
-      "likes": 0,
+      "views": 251,
+      "likes": 2,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
       "channelTitle": "VİP Magazin Gündemi"
@@ -6661,7 +6703,7 @@
       "title": "Deniz Göktaş, The New York Times'ın 2026 yılı en iyileri listesine girdi #Shorts",
       "published": "2026-12-17T08:12:22Z",
       "thumbnail": "https://i.ytimg.com/vi/jGIVfAnBLHQ/mqdefault.jpg",
-      "views": 94,
+      "views": 152,
       "likes": 2,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -6672,8 +6714,8 @@
       "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu'nun ehliyetine el konuldu #Shorts",
       "published": "2026-12-17T08:12:19Z",
       "thumbnail": "https://i.ytimg.com/vi/geQYR3CRdYo/mqdefault.jpg",
-      "views": 427,
-      "likes": 1,
+      "views": 678,
+      "likes": 2,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
       "channelTitle": "VİP Magazin Gündemi"
@@ -6683,7 +6725,7 @@
       "title": "Vasiyetini açıklayan Lale Belkıs yeğenleriyle miras yüzünden küstü #Shorts",
       "published": "2026-12-16T21:23:42Z",
       "thumbnail": "https://i.ytimg.com/vi/3tLXYUY9ehE/mqdefault.jpg",
-      "views": 882,
+      "views": 941,
       "likes": 6,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -6694,8 +6736,8 @@
       "title": "Ömür Gedik'in acı günü: Sosyal medya hesabından duyurdu #Shorts",
       "published": "2026-12-16T21:23:41Z",
       "thumbnail": "https://i.ytimg.com/vi/nDwGQzuRdR8/mqdefault.jpg",
-      "views": 511,
-      "likes": 1,
+      "views": 619,
+      "likes": 2,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
       "channelTitle": "VİP Magazin Gündemi"
@@ -6705,7 +6747,7 @@
       "title": "Menderes Utku kimdir, eşi kim? Yeşilçam'ın yıldızı 64 yaşında baba olmaya hazırlanıyor! #Shorts",
       "published": "2026-12-16T13:18:49Z",
       "thumbnail": "https://i.ytimg.com/vi/JcvqiF1sVoo/mqdefault.jpg",
-      "views": 276,
+      "views": 280,
       "likes": 1,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -6716,8 +6758,8 @@
       "title": "Zeynep Bastık, Sezen Aksu'nun ardından Londra'daki Royal Albert Hall'da konser verecek ikinci Türk k",
       "published": "2026-12-16T06:07:31Z",
       "thumbnail": "https://i.ytimg.com/vi/7xXOrMV_uzo/mqdefault.jpg",
-      "views": 298,
-      "likes": 3,
+      "views": 318,
+      "likes": 4,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
       "channelTitle": "VİP Magazin Gündemi"
@@ -6738,7 +6780,7 @@
       "title": "Zeytin Dalı’nda Müge İplikçi’nin yeni konuğu Yekta Kopan #Shorts",
       "published": "2026-12-16T02:32:02Z",
       "thumbnail": "https://i.ytimg.com/vi/OsYI6xOXtGI/mqdefault.jpg",
-      "views": 136,
+      "views": 137,
       "likes": 0,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -6771,7 +6813,7 @@
       "title": "Teoman'dan yıllar sonra gelen itiraf: 'O defterleri kapattım' - İzmir Haber - İzmir Son Dakika Haber",
       "published": "2026-12-15T10:18:49Z",
       "thumbnail": "https://i.ytimg.com/vi/gFtGN5VvYeI/mqdefault.jpg",
-      "views": 156,
+      "views": 155,
       "likes": 0,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -6793,7 +6835,7 @@
       "title": "72 yaşındaki Ali Ağaoğlu 6. kez baba oldu: Bebeğe verilen isim dikkat çekti #Shorts",
       "published": "2026-12-15T02:25:32Z",
       "thumbnail": "https://i.ytimg.com/vi/n9GP_iN_W5Y/mqdefault.jpg",
-      "views": 1180,
+      "views": 1187,
       "likes": 8,
       "comments": 2,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -6815,7 +6857,7 @@
       "title": "Necati Arıcı'dan duygulandıran paylaşım: İyi ki seni sevmişim Şimal'im #Shorts",
       "published": "2026-12-14T17:22:40Z",
       "thumbnail": "https://i.ytimg.com/vi/91uAKJouyI4/mqdefault.jpg",
-      "views": 1021,
+      "views": 1024,
       "likes": 5,
       "comments": 0,
       "channelId": "UC578HZm7EzPbGp8hJKOUHbw",
@@ -6855,11 +6897,22 @@
       "channelTitle": "VİP Magazin Gündemi"
     },
     {
+      "videoId": "ANqHsE_Lytc",
+      "title": "Çip Tedariki Neden 52 Haftaya Çıktı? Küresel Krizin Arkasındaki Gerçek #shorts",
+      "published": "2026-12-17T17:00:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/ANqHsE_Lytc/mqdefault.jpg",
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
+      "channelTitle": "MerakLab"
+    },
+    {
       "videoId": "6vxtFp9HoS8",
       "title": "Ay'ın Altındaki 4 Dev Tünel Keşfedildi! #shorts",
       "published": "2026-12-17T09:00:43Z",
       "thumbnail": "https://i.ytimg.com/vi/6vxtFp9HoS8/mqdefault.jpg",
-      "views": 9,
+      "views": 26,
       "likes": 0,
       "comments": 0,
       "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
@@ -6870,7 +6923,7 @@
       "title": "ABD Ordusu Neden Osmanlı'dan Deve Satın Aldı? 🐪 #shorts",
       "published": "2026-12-16T17:01:13Z",
       "thumbnail": "https://i.ytimg.com/vi/VZJmxE3y4Oc/mqdefault.jpg",
-      "views": 164,
+      "views": 192,
       "likes": 5,
       "comments": 0,
       "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
@@ -6881,7 +6934,7 @@
       "title": "12 Yıl Duran Dev Petrol Hattı Nasıl Açıldı? #shorts",
       "published": "2026-12-16T09:00:56Z",
       "thumbnail": "https://i.ytimg.com/vi/Um7iVoJ145s/mqdefault.jpg",
-      "views": 132,
+      "views": 140,
       "likes": 0,
       "comments": 0,
       "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
@@ -6947,7 +7000,7 @@
       "title": "Doğalgaz Kombileri Tarihe mi Karışıyor? Isı Pompası Gerçeği #shorts",
       "published": "2026-12-10T17:00:42Z",
       "thumbnail": "https://i.ytimg.com/vi/_ikm-LYj3Gw/mqdefault.jpg",
-      "views": 166,
+      "views": 167,
       "likes": 1,
       "comments": 0,
       "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
@@ -7064,23 +7117,45 @@
       "channelTitle": "MerakLab"
     },
     {
-      "videoId": "f5EmuQYugQE",
-      "title": "24 Saatlik Mavi Ekran Krizi: Dünyayı Durduran Hata #shorts",
-      "published": "2026-12-05T09:00:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/f5EmuQYugQE/mqdefault.jpg",
-      "views": 252,
+      "videoId": "xwo5Mlk-c6A",
+      "title": "ŞOK 19 Aralık Aktüel: Platin Kaplama Tavla 499 TL",
+      "published": "2026-12-17T17:28:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/xwo5Mlk-c6A/mqdefault.jpg",
+      "views": 375,
       "likes": 1,
       "comments": 0,
-      "channelId": "UCCnx6P_R_uEHPbK5P5gOJJg",
-      "channelTitle": "MerakLab"
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "WvK-IVeC2rs",
+      "title": "A101 17 Aralık Aktüel: Philips Espresso Makinesi 17.499 TL",
+      "published": "2026-12-17T16:28:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/WvK-IVeC2rs/mqdefault.jpg",
+      "views": 219,
+      "likes": 0,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
+    },
+    {
+      "videoId": "a_Wg_WlogvQ",
+      "title": "Migros 17 Aralık Aktüel: Rinso 10kg Deterjan 399.95 TL",
+      "published": "2026-12-17T15:27:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/a_Wg_WlogvQ/mqdefault.jpg",
+      "views": 329,
+      "likes": 4,
+      "comments": 0,
+      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
+      "channelTitle": "İndirimLab"
     },
     {
       "videoId": "CBCUXZEHYp8",
       "title": "A101 17 Aralık Manav Broşürü: Otuzlu Yumurta 129 TL",
       "published": "2026-12-17T14:27:19Z",
       "thumbnail": "https://i.ytimg.com/vi/CBCUXZEHYp8/mqdefault.jpg",
-      "views": 239,
-      "likes": 0,
+      "views": 891,
+      "likes": 1,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
       "channelTitle": "İndirimLab"
@@ -7090,8 +7165,8 @@
       "title": "BİM 23 Aralık Aktüel: BabyBjörn Mini Kanguru 7.750 TL",
       "published": "2026-12-17T13:26:59Z",
       "thumbnail": "https://i.ytimg.com/vi/vK7-lHLGnBc/mqdefault.jpg",
-      "views": 187,
-      "likes": 1,
+      "views": 205,
+      "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
       "channelTitle": "İndirimLab"
@@ -7101,7 +7176,7 @@
       "title": "A101 17 Aralık Aktüel: LG 55 inç Smart TV 37.999 TL",
       "published": "2026-12-17T12:26:56Z",
       "thumbnail": "https://i.ytimg.com/vi/zJFvjx6NgEg/mqdefault.jpg",
-      "views": 54,
+      "views": 336,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -7112,7 +7187,7 @@
       "title": "A101 17 Aralık Aktüel Pati Broşürü: Royal Canin 10 kg 4.199 TL",
       "published": "2026-12-17T11:26:40Z",
       "thumbnail": "https://i.ytimg.com/vi/ZQxX5Gzasdg/mqdefault.jpg",
-      "views": 167,
+      "views": 169,
       "likes": 1,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -7123,7 +7198,7 @@
       "title": "Migros 21 Aralık Aktüel: Selpak Kaşmir 16'lı Tuvalet Kağıdı 169,95 TL",
       "published": "2026-12-17T10:10:34Z",
       "thumbnail": "https://i.ytimg.com/vi/rGewC6AgbjA/mqdefault.jpg",
-      "views": 368,
+      "views": 504,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -7134,7 +7209,7 @@
       "title": "A101 17 Aralık Aktüel: Yudum Ayçiçek 239 TL + Buzdolabı",
       "published": "2026-12-16T15:08:42Z",
       "thumbnail": "https://i.ytimg.com/vi/ce74rF-PNc8/mqdefault.jpg",
-      "views": 1041,
+      "views": 1045,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -7145,7 +7220,7 @@
       "title": "Migros 16 Aralık Broşürü: Colgate Diş Macunu 89,95 TL",
       "published": "2026-12-16T12:07:48Z",
       "thumbnail": "https://i.ytimg.com/vi/vZvUabT7OMU/mqdefault.jpg",
-      "views": 222,
+      "views": 223,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -7156,7 +7231,7 @@
       "title": "ŞOK",
       "published": "2026-12-16T11:07:10Z",
       "thumbnail": "https://i.ytimg.com/vi/8uI271Li1yM/mqdefault.jpg",
-      "views": 335,
+      "views": 337,
       "likes": 1,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -7167,7 +7242,7 @@
       "title": "A101 17 Aralık Aktüel: Doğuş Demlik Poşet Çay 150 TL",
       "published": "2026-12-16T10:07:01Z",
       "thumbnail": "https://i.ytimg.com/vi/0SneZVJVyAk/mqdefault.jpg",
-      "views": 1014,
+      "views": 1018,
       "likes": 1,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -7178,7 +7253,7 @@
       "title": "BİM 23 Aralık Aktüel: Monster Laptop 49.900 TL",
       "published": "2026-12-15T21:36:13Z",
       "thumbnail": "https://i.ytimg.com/vi/Ck4y257RQI4/mqdefault.jpg",
-      "views": 97,
+      "views": 96,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -7189,7 +7264,7 @@
       "title": "BİM 22 Aralık Aktüel: Teksüt 1 kg Kaşar Peyniri 499 TL",
       "published": "2026-12-15T20:36:06Z",
       "thumbnail": "https://i.ytimg.com/vi/X-xJolAxdck/mqdefault.jpg",
-      "views": 552,
+      "views": 555,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -7244,7 +7319,7 @@
       "title": "Migros 3-21 Aralık Aktüel: 5L Sızma Zeytinyağı 999 TL",
       "published": "2026-12-15T15:34:16Z",
       "thumbnail": "https://i.ytimg.com/vi/UR3VglPwzR4/mqdefault.jpg",
-      "views": 544,
+      "views": 547,
       "likes": 0,
       "comments": 0,
       "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
@@ -7262,44 +7337,22 @@
       "channelTitle": "İndirimLab"
     },
     {
-      "videoId": "_AUakJ1prw4",
-      "title": "ŞOK 13-21 Aralık Aktüel: Garaj Home Kahve Köşesi 6.299 TL",
-      "published": "2026-12-15T13:33:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/_AUakJ1prw4/mqdefault.jpg",
-      "views": 294,
+      "videoId": "5J-1dN3HkJo",
+      "title": "Samsung Odyssey G5 vs Odyssey G6: Which Gaming Monitor Wins?",
+      "published": "2026-12-17T18:20:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/5J-1dN3HkJo/mqdefault.jpg",
+      "views": 45,
       "likes": 0,
       "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "mma5p8SsW9s",
-      "title": "BİM 12-18 Aralık Aktüel Broşürü: Türk Kahvesi 79,50 TL",
-      "published": "2026-12-15T09:07:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/mma5p8SsW9s/mqdefault.jpg",
-      "views": 521,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
-    },
-    {
-      "videoId": "16VnrJQPDNQ",
-      "title": "BİM 11-14 Aralık Aktüel: 30'lu Yumurta 149 TL",
-      "published": "2026-12-12T10:05:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/16VnrJQPDNQ/mqdefault.jpg",
-      "views": 1010,
-      "likes": 0,
-      "comments": 0,
-      "channelId": "UCYmOwFfLOjSHENET9FJaGIQ",
-      "channelTitle": "İndirimLab"
+      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
+      "channelTitle": "VersusLab"
     },
     {
       "videoId": "mi2J9ucJm3s",
       "title": "E2 vs E3 Pro: Speed, Power, and Range Showdown",
       "published": "2026-12-17T13:15:08Z",
       "thumbnail": "https://i.ytimg.com/vi/mi2J9ucJm3s/mqdefault.jpg",
-      "views": 97,
+      "views": 103,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -7310,7 +7363,7 @@
       "title": "AMD Ryzen 5 5600X vs Ryzen 7 5700X: Which AM4 CPU Wins?",
       "published": "2026-12-16T18:16:00Z",
       "thumbnail": "https://i.ytimg.com/vi/QNLmR19DmEg/mqdefault.jpg",
-      "views": 298,
+      "views": 322,
       "likes": 1,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -7321,8 +7374,8 @@
       "title": "Samsung Galaxy Watch 6 vs Galaxy Watch 7: What Changed?",
       "published": "2026-12-16T13:14:22Z",
       "thumbnail": "https://i.ytimg.com/vi/PmsWkpFXGmE/mqdefault.jpg",
-      "views": 105,
-      "likes": 1,
+      "views": 151,
+      "likes": 2,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
       "channelTitle": "VersusLab"
@@ -7332,7 +7385,7 @@
       "title": "Segway F2 Pro vs F3 Pro: Which Scooter Is Worth It?",
       "published": "2026-12-15T18:27:09Z",
       "thumbnail": "https://i.ytimg.com/vi/PtzAKb2bEGU/mqdefault.jpg",
-      "views": 247,
+      "views": 309,
       "likes": 1,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -7343,7 +7396,7 @@
       "title": "Intel Arc B580 vs AMD RX 9060 XT: Which GPU Wins?",
       "published": "2026-12-15T13:51:56Z",
       "thumbnail": "https://i.ytimg.com/vi/QojfVkAHkt0/mqdefault.jpg",
-      "views": 505,
+      "views": 511,
       "likes": 1,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -7354,7 +7407,7 @@
       "title": "Insta360 X3 vs Insta360 X4 Air: 8K Video vs 72 MP Stills",
       "published": "2026-12-11T21:00:31Z",
       "thumbnail": "https://i.ytimg.com/vi/zkOWNAX0vbI/mqdefault.jpg",
-      "views": 278,
+      "views": 280,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -7365,7 +7418,7 @@
       "title": "DJI Avata 360 vs DJI Mini 5 Pro: Range vs Battery Life",
       "published": "2026-12-11T13:12:08Z",
       "thumbnail": "https://i.ytimg.com/vi/g2Bn27ZUsd4/mqdefault.jpg",
-      "views": 505,
+      "views": 506,
       "likes": 3,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -7387,7 +7440,7 @@
       "title": "Samsung OLED G9 vs OLED G8: Which Curved Monitor Wins?",
       "published": "2026-12-10T21:00:34Z",
       "thumbnail": "https://i.ytimg.com/vi/RVsEx4xpPMI/mqdefault.jpg",
-      "views": 348,
+      "views": 349,
       "likes": 1,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -7409,7 +7462,7 @@
       "title": "DJI Mini 4 Pro Review: 249g Drone with 20km Range",
       "published": "2026-12-10T07:33:01Z",
       "thumbnail": "https://i.ytimg.com/vi/gkq1kfwvxPQ/mqdefault.jpg",
-      "views": 447,
+      "views": 448,
       "likes": 2,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -7431,7 +7484,7 @@
       "title": "BenQ X3100i 4K Projector Review: Brightness & Performance",
       "published": "2026-12-08T23:01:31Z",
       "thumbnail": "https://i.ytimg.com/vi/rxE3QFPZPYM/mqdefault.jpg",
-      "views": 266,
+      "views": 268,
       "likes": 2,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -7453,7 +7506,7 @@
       "title": "DJI Avata 360 vs DJI Neo 2: Full Drone Specs Comparison",
       "published": "2026-12-08T21:00:45Z",
       "thumbnail": "https://i.ytimg.com/vi/5ZQtF7hQwi8/mqdefault.jpg",
-      "views": 379,
+      "views": 380,
       "likes": 2,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -7464,7 +7517,7 @@
       "title": "Dyson V12 vs V15: Which Should You Buy?",
       "published": "2026-12-07T23:01:00Z",
       "thumbnail": "https://i.ytimg.com/vi/rKw-0FbAGhw/mqdefault.jpg",
-      "views": 238,
+      "views": 239,
       "likes": 0,
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
@@ -7502,18 +7555,7 @@
       "comments": 0,
       "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
       "channelTitle": "VersusLab"
-    },
-    {
-      "videoId": "QSUWzi1yPoQ",
-      "title": "Segway GT3 vs Segway ZT3 Pro: Scooter Comparison",
-      "published": "2026-12-06T22:00:50Z",
-      "thumbnail": "https://i.ytimg.com/vi/QSUWzi1yPoQ/mqdefault.jpg",
-      "views": 317,
-      "likes": 2,
-      "comments": 0,
-      "channelId": "UCeM_sh0YYj_W1akuuH_MMUQ",
-      "channelTitle": "VersusLab"
     }
   ],
-  "lastUpdated": "2026-12-17T14:53:46Z"
+  "lastUpdated": "2026-12-17T19:32:01Z"
 }
